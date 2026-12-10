@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://urekka-health-care.vercel.app/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://urekka-health-care.vercel.app/images/urekka-exterior.jpg</image:loc><image:caption>Urekka Health Care clinic building in Mahanadi Vihar, Cuttack</image:caption></image:image></url>
+  <url><loc>https://urekka-health-care.vercel.app/dr-prabash-nayak</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://urekka-health-care.vercel.app/images/dr-prabash-nayak.jpg</image:loc><image:caption>Dr. Prabash Nayak, best urologist in Odisha, Cuttack and Bhubaneswar</image:caption></image:image></url>
+  <url><loc>https://urekka-health-care.vercel.app/services</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://urekka-health-care.vercel.app/book</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://urekka-health-care.vercel.app/about</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://urekka-health-care.vercel.app/conditions</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://urekka-health-care.vercel.app/gallery</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://urekka-health-care.vercel.app/images/urekka-exterior.jpg</image:loc><image:caption>Urekka Health Care Cuttack</image:caption></image:image></url>
+  <url><loc>https://urekka-health-care.vercel.app/tools</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>
